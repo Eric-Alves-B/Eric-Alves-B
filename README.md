@@ -16,14 +16,14 @@ public class Eric {
 <!-- Presentation -->
 <p align="center">
   A student from Brazil.<br>
-  🔭 I'm looking for my first job opportunity. My dream is to one day work in another country.
+  📊 I'm currently interning in Analytics. My dream is to one day work in another country.
 </p>
 
 <!-- Dropdown -->
 <details>
   <summary>👨‍💻 More about me</summary>
   <br>
-  💬 I'm a 23 year old Data Analyst based in Brazil. I'm fluent in English and have experience with Java, React, Python, Excel, Power BI, SQL, and Spring Boot.
+  💬 I'm a 23 year old Analytics intern based in Brazil. I'm fluent in English and have experience with Java, React, Python, Excel, Power BI, SQL, and Spring Boot.
 🎯  I'm passionate about building software, continuously learning, and solving real-world problems.
 ⚡ Outside of coding, I enjoy reading manga, training Brazilian Jiu-Jitsu, watching movies, and playing games.
 </details>
